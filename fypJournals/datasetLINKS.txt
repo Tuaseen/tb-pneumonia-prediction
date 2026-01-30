@@ -1,0 +1,68 @@
+1:
+NIH ChestX-ray14
+🔗 https://nihcc.app.box.com/v/ChestXray-NIHCC
+
+CheXpert (Stanford)
+🔗 https://stanfordmlgroup.github.io/chexpert/
+
+MIMIC-CXR (requires approval)
+🔗 https://physionet.org/content/mimic-cxr/
+
+2:
+🔗 Shenzhen:
+https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Shenzhen/
+
+🔗 Montgomery:
+https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Montgomery/
+
+3:
+🔗 https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
+
+4:
+🔗 COVID-19 + Pneumonia + Normal:
+https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database
+
+🔗 TB Dataset:
+https://www.kaggle.com/datasets/tawsifurrahman/tuberculosis-tb-chest-xray-dataset
+
+5:
+🔗 Shenzhen:
+https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Shenzhen/
+
+🔗 Montgomery:
+https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Montgomery/
+
+6:
+🔗 TBX-11K:
+https://www.kaggle.com/datasets/usmanshams/tbx-11
+
+🔗 Montgomery:
+https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Montgomery/
+
+7:
+🔗 https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
+
+8:
+RSNA Pneumonia Detection Dataset
+🔗 https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge/data
+
+Contains ~30,000 annotated CXR images labeled by radiologists for pneumonia vs normal.
+
+Chest X-Ray (Pneumonia, COVID-19, TB) Multiclass Dataset (Kaggle) (used as supplemental)
+🔗 https://www.kaggle.com/datasets/jtiptj/chest-xray-pneumoniacovid19tuberculosis
+
+Contains Normal, Pneumonia, COVID-19, and TB classes.
+
+9:
+Shenzhen TB Chest X-ray Dataset
+🔗 https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Shenzhen/
+
+Contains TB and Normal images from Shenzhen Hospital (China).
+
+Montgomery County TB Chest X-ray Dataset
+🔗 https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Montgomery/
+
+Smaller benchmark TB CXR dataset.
+
+Belarus Chest X-ray TB Dataset (mentioned)
+• This dataset (≈306 TB scans) is described in the paper, though you may need institutional access or direct author request for full download URLs; El-Ghany et al. report its existence as novel geographic data.
